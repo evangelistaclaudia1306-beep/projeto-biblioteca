@@ -1,0 +1,32 @@
+[
+    {
+        "titulo": "A Hora da Estrela",
+        "autor": "Clarice Lispector",
+        "ano": 1977,
+        "disponivel": "Sim"
+    },
+    {
+        "titulo": "Quarto de Despejo: Diário de uma Favelada",
+        "autor": "Carolina Maria de Jesus",
+        "ano": 1960,
+        "disponivel": "Sim"
+    },
+    {
+        "titulo": "O Menino Maluquinho",
+        "autor": "Ziraldo",
+        "ano": 1980,
+        "disponivel": "Sim"
+    },
+    {
+        "titulo": "O Mistério do Coelho Pensante",
+        "autor": "Clarice Lispector",
+        "ano": 1967,
+        "disponivel": "Sim"
+    },
+    {
+        "titulo": "Vidas Secas",
+        "autor": "Graciliano Ramos",
+        "ano": 1938,
+        "disponivel": "Sim"
+    }
+]
