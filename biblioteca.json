@@ -28,5 +28,17 @@
         "autor": "Graciliano Ramos",
         "ano": 1938,
         "disponivel": "Sim"
+    },
+    {
+        "titulo": "O Pequeno Príncipe",
+        "autor": "Antoine de Saint-Exupéry",
+        "ano": 1943,
+        "disponivel": "Sim"
+    },
+    {
+        "titulo": "É Assim que Acaba",
+        "autor": "Colleen Hoover",
+        "ano": 2016,
+        "disponivel": "Sim"
     }
 ]
